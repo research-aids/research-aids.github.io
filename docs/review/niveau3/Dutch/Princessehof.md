@@ -13,8 +13,6 @@ nav_exclude: False
 
 # Keramiekmuseum Princessehof
 
-[English version](https://research-aids.github.io//review/niveau3/English/Princessehof.html){: .btn .btn-outline .flex-justify-between}
-
 [Download PDF](https://raw.githubusercontent.com/colonial-heritage/research-aids/refs/heads/main/EXPORTS/PDF/review/niveau3/Dutch/Princessehof.pdf){: .btn .btn-outline .flex-justify-between}        [Download DOCX](https://raw.githubusercontent.com/colonial-heritage/research-aids/refs/heads/main/EXPORTS/DOCX/review/niveau3/Dutch/Princessehof.docx){: .btn .btn-outline .flex-justify-between}
 
 
