@@ -66,13 +66,13 @@ __Registration system and inventory cards.__ In 2025–2026 in particular, descr
 
 #### Printed sources and literature
 
-- __J.G. Huyser et al., _Guide to the Collection of Indonesian and Chinese Art in Leeuwarden_ (1917).__ The first museum guide, and thus a snapshot of the collection at the time of the opening.
-- __A.T. van der Meulen, _The Indonesian Collection at Bergum_ (Burgum 1906).__ The catalogue of Van der Meulen’s own museum ([WorldCat](https://tresoar.on.worldcat.org/oclc/64792724)).
+-	__J.G. Huyser e.a., _Gids voor de verzameling van Indonesische en Chineesche kunst te Leeuwarden_ (1917).__ The first museum guide, and thus a snapshot of the collection at the time of the opening.
+- __A.T. van der Meulen, _De Indische Verzameling te Bergum_ (Burgum 1906).__ The catalogue of Van der Meulen’s own museum ([WorldCat](https://tresoar.on.worldcat.org/oclc/64792724)).
 - __Museum Princessehof, annual reports 1917–2012.__ These list acquisitions, donors and loans by year; a complete set of management copies is held in the Princessehof archive at Tresoar.
-- __Antoon Ott, _[The Collector’s Passion: a biography of Nanne Ottema (1874–1955)](https://doi.org/10.33612/diss.223304894)_ (PhD thesis, University of Groningen; Gorredijk: Noordboek 2022).__ The standard biography, largely based on the Ottema archive.
-- __Saskia Bak (ed.), _Nanne Ottema: a colourful collector_ (Franeker: Van Wijnen 1999).__
-- __Jill Hendriks, Peter Jan Bromhof and David McKay, _Pasja van het Glas: travelling collector Anne Tjibbes van der Meulen_ (Leiden: National Museum of Antiquities 2009).__ On Van der Meulen, accompanying the exhibition about him in 2009–2011.
-- __Masha van der Heyde, ‘From the collection of Anne Tjibbes van der Meulen: Indo-Javanese sculptures’, _Keramika_ 15:1 (2003) 12–17.__
+- __Antoon Ott, _[Verzameldrift: biografie van Nanne Ottema (1874-1955)](https://doi.org/10.33612/diss.223304894)_ (PhD thesis, University of Groningen; Gorredijk: Noordboek 2022).__ The standard biography, largely based on the Ottema archive.
+-	__Saskia Bak (red.), _Nanne Ottema: een kleurrijk verzamelaar_ (Franeker: Van Wijnen 1999).__
+-	__Jill Hendriks, Peter Jan Bromhof en David McKay, _Pasja van het Glas: reizend verzamelaar Anne Tjibbes van der Meulen_ (Leiden: Rijksmuseum van Oudheden 2009).__ On Van der Meulen, accompanying the exhibition about him in 2009–2011.
+-	__Masha van der Heyde, 'Uit de collectie van Anne Tjibbes van der Meulen: Indo-Javaanse sculpturen', _Keramika_ 15:1 (2003) 12-17.__
 - __Koos van Brakel et al., _A Passion for Indonesian Art: The Georg Tillmann (1882–1941) Collection at the Tropenmuseum Amsterdam_ (Amsterdam: Tropenmuseum 1996).__ On Tillmann, Groenevelt and their circle.
 - __H.R.A. Muller, _Javanese terracottas: terra incognita_ (1978).__ Describes the terracottas from the Muller-Coelingh donation.
 
