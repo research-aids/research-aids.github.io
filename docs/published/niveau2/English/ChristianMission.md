@@ -5,7 +5,7 @@ parent: niveau2
 ancestor: Published
 nav_enabled: true
 has_toc: true
-date: 2026-12-23
+date: 2026-12-24
 nav_exclude: True
 --- 
 
@@ -23,7 +23,7 @@ Protestant and Catholic missionaries contributed to the collection of cultural o
 
 ### Description
 
-Catholic and Protestant missionaries were active in many colonised areas, working closely with the colonial authorities. They were often the first Europeans to settle permanently in a region. Missionaries were active in the various Dutch colonies, particularly Suriname and the Dutch East Indies. They were also active in regions that were not colonised by the Dutch, such as China, the United States and Congo. Conversely, non-Dutch missionaries and missionaries were also active within Dutch colonies.Missionary organisations, both Catholic and Protestant, had mutually defined regions in which they were active. 
+Catholic and Protestant missionaries were active in many colonised areas, working closely with the colonial authorities. They were often the first Europeans to settle permanently in a region. Missionaries were active in the various Dutch colonies, particularly Suriname and the Dutch East Indies. They were also active in regions that were not colonised by the Dutch, such as China, the United States and Congo. Conversely, non-Dutch missionaries and missionaries were also active within Dutch colonies. Missionary organisations, both Catholic and Protestant, had mutually defined regions in which they were active. 
 
 The missionaries brought back objects from the areas where they were working, sometimes at the request of the organisations that sent them out. The objects were used to educate novice missionaries and for fundraising purposes. Objects disposed of by the missionary organisations ended up in other collections, for example at ethnographic museums. Individual missionaries also donated and sold objects to such museums while other objects from the mission ended up in trade and private collections. The collection of the former [Volkenkundig Museum 'Gerardus van der Leeuw'](https://app.colonialcollections.nl/en/research-aids/https%3A%2F%2Fn2t%252Enet%2Fark%3A%2F27023%2Fd40d1b8cb736d6f4e8b697af45a628ee) is a good example of a private collection made up of objects that were collected by missionaries.
 

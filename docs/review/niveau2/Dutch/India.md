@@ -5,7 +5,7 @@ parent: niveau2
 ancestor: Review
 nav_enabled: true
 has_toc: true
-date: 2026-12-23
+date: 2026-12-24
 nav_exclude: False
 --- 
 
@@ -35,7 +35,11 @@ Koperen platen uit het Chola-rijk werden in 2026 gerestitueerd [advies en bijlag
 - Potje van versteend hout, [geschonken](https://kzgwonline.nl/records/potje-van-versteend-hout) door Jacob Noels van Serooskerke, afkomstig uit Sri Lanka of India
 - [Schenkingen](https://kzgwonline.nl/persoon/s-gravezande-adrianus) van Adrianus 's-Gravezande
 #### V&A
-- [Schilderij](https://collections.vam.ac.uk/item/O434266/painting/) van Joan Ketelaars ambassade naar de koning van Udaipur (identiek aan het werk in het Rijks). Zie hierover ook: A. Topsfield, ‘Ketelaar’s Embassy and the Farangi Theme in the Art of Udaipur’, Oriental Art (new series), 30, 4 (1984-5). - [Maharana Sangram Singh receives the embassy of Johan Josua Ketelaar](https://collections.vam.ac.uk/item/O434267/maharana-sangram-singh-receives-the-painting/) - [Parade of the Sons of Shah Jahan on Composite Horses and Elephants](https://collections.vam.ac.uk/item/O69124/parade-of-the-sons-of-oil-painting-willem-schellinks/) - [Wall hanging](https://collections.vam.ac.uk/item/O88502/wall-hanging-hanging-unknown/) - [Petticoat Piece-Goods](https://collections.vam.ac.uk/item/O17083/petticoat-piece-goods-unknown/)
+- [Schilderij](https://collections.vam.ac.uk/item/O434266/painting/) van Joan Ketelaars ambassade naar de koning van Udaipur (identiek aan het werk in het Rijks). Zie hierover ook: A. Topsfield, ‘Ketelaar’s Embassy and the Farangi Theme in the Art of Udaipur’, Oriental Art (new series), 30, 4 (1984-5).
+- [Maharana Sangram Singh receives the embassy of Johan Josua Ketelaar](https://collections.vam.ac.uk/item/O434267/maharana-sangram-singh-receives-the-painting/)
+- [Parade of the Sons of Shah Jahan on Composite Horses and Elephants](https://collections.vam.ac.uk/item/O69124/parade-of-the-sons-of-oil-painting-willem-schellinks/)
+- [Wall hanging](https://collections.vam.ac.uk/item/O88502/wall-hanging-hanging-unknown/)
+- [Petticoat Piece-Goods](https://collections.vam.ac.uk/item/O17083/petticoat-piece-goods-unknown/)
 #### Victoria Memorial, Kolkata
 - [Portret](https://museumsofindia.gov.in/repository/record/vmh_kol-R2998-17889) van Daniel Anthony Overbeek, de laatste Nederlandse resident van Bengalen ([ook op Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Daniel_Anthony_Overbeek.jpg))
 ### Natuurhistorisch verzamelen?
